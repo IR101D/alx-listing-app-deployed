@@ -49,7 +49,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-6"
     },
-    image: "https://example.com/image1.jpg",
+    image: "https://images.unsplash.com/photo-1613977257363-707ba9348227",
     discount: ""
   },
   {
@@ -67,7 +67,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "5-7"
     },
-    image: "https://example.com/image2.jpg",
+    image: "https://images.unsplash.com/photo-1741932881248-c914500f2ca1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     discount: "30"
   },
   {
@@ -85,7 +85,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-3"
     },
-    image: "https://example.com/image3.jpg",
+    image: "https://images.unsplash.com/photo-1705281238460-28fe48836205?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     discount: ""
   },
   {
@@ -103,7 +103,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "2-4"
     },
-    image: "https://example.com/image4.jpg",
+    image: "https://media.istockphoto.com/id/2053196165/photo/night-scene-modern-style-luxury-black-living-room-with-city-view-3d-render.jpg?s=612x612&w=is&k=20&c=Bf9mY6Ro-kC5-PLvl8OxHyZY4sEk4enzyZfgahz4lCw=",
     discount: "15"
   },
   {
@@ -121,7 +121,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "4-6"
     },
-    image: "https://example.com/image5.jpg",
+    image: "https://plus.unsplash.com/premium_photo-1686090450479-370d5ddf4de1?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Uml2ZXJzaWRlJTIwQ2FiaW58ZW58MHx8MHx8fDA%3D",
     discount: "20"
   },
   {
@@ -139,7 +139,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "8-10"
     },
-    image: "https://example.com/image6.jpg",
+    image: "https://media.istockphoto.com/id/2228611833/photo/luxurious-beachfront-villa-with-infinity-pool.jpg?s=612x612&w=is&k=20&c=XeOCC1UanjFv5s1g3twWWdNRDqvdTJaCNs4tNlG4xJI=",
     discount: ""
   },
   {
@@ -157,7 +157,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image7.jpg",
+    image: "https://i.pinimg.com/736x/9d/72/05/9d720537d00d52a011e1051b77b709c4.jpg",
     discount: "10"
   },
   {
@@ -175,7 +175,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "5-6"
     },
-    image: "https://example.com/image8.jpg",
+    image: "https://i.pinimg.com/736x/7c/2f/48/7c2f48c6a88c2d8f4aff0383aa58b939.jpg",
     discount: "25"
   },
   {
@@ -193,7 +193,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-3"
     },
-    image: "https://example.com/image9.jpg",
+    image: "https://i.pinimg.com/736x/f9/e4/4d/f9e44d869d54edf3e9864b12c44c7c19.jpg",
     discount: ""
   },
   {
@@ -211,7 +211,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "5-7"
     },
-    image: "https://example.com/image10.jpg",
+    image: "https://i.pinimg.com/736x/81/7e/58/817e58a6ee7cf7d820377d90bf44090a.jpg",
     discount: "40"
   },
   {
@@ -229,7 +229,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "6-8"
     },
-    image: "https://example.com/image11.jpg",
+    image: "https://i.pinimg.com/736x/04/c4/d2/04c4d25f26bcf900497fa5f99513e2d2.jpg",
     discount: "50"
   },
   {
@@ -247,7 +247,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-6"
     },
-    image: "https://example.com/image12.jpg",
+    image: "https://i.pinimg.com/736x/9d/72/05/9d720537d00d52a011e1051b77b709c4.jpg",
     discount: ""
   },
   {
@@ -265,7 +265,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "2-4"
     },
-    image: "https://example.com/image13.jpg",
+    image: "https://i.pinimg.com/736x/2d/10/be/2d10be906eb6a01adc09b35be351c1e2.jpg",
     discount: "35"
   },
   {
@@ -283,7 +283,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2"
     },
-    image: "https://example.com/image14.jpg",
+    image: "https://i.pinimg.com/736x/49/19/21/49192120eb3cefb20db71db18fdc807b.jpg",
     discount: ""
   },
   {
@@ -301,7 +301,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "6-8"
     },
-    image: "https://example.com/image15.jpg",
+    image: "https://i.pinimg.com/736x/3e/6e/45/3e6e45fb6b39d4ec6f978e790965bfa6.jpg",
     discount: "20"
   },
   {
@@ -319,7 +319,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-4"
     },
-    image: "https://example.com/image16.jpg",
+    image: "https://i.pinimg.com/736x/01/73/82/017382fb02c1e305bcafbeaa593645fa.jpg",
     discount: "25"
   },
   {
@@ -337,7 +337,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "6-8"
     },
-    image: "https://example.com/image17.jpg",
+    image: "https://i.pinimg.com/736x/0a/b8/21/0ab82177a7e56b3502eff24f581e8b7b.jpg",
     discount: "30"
   },
   {
@@ -355,7 +355,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image18.jpg",
+    image: "https://i.pinimg.com/736x/9d/6c/ed/9d6ced9e4f585dc58dcf4e81911e6577.jpg",
     discount: ""
   },
   {
@@ -373,7 +373,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "5",
       occupants: "8-10"
     },
-    image: "https://example.com/image19.jpg",
+    image: "https://i.pinimg.com/736x/12/58/95/125895115d299703a40876ec16f367cc.jpg",
     discount: "60"
   },
   {
@@ -391,7 +391,7 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image20.jpg",
+    image: "https://i.pinimg.com/736x/e5/a1/4a/e5a14a700c91b575d4c39ec0547b0d19.jpg",
     discount: ""
   }
 ];
